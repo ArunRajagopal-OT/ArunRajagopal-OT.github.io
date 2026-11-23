@@ -9,7 +9,7 @@
 (function () {
   var PARTS = ['site-00', 'site-01', 'site-02', 'site-03', 'site-04', 'site-05', 'site-06', 'site-07', 'site-08',
     'site-09a', 'site-09b1', 'site-09s', 'site-09b1x', 'site-09b2ascii1', 'site-09b2ascii2', 'site-10a',
-    'site-10b1', 'site-10b21', 'site-10b22', 'site-11a', 'site-11b'];
+    'site-10b1', 'site-10b21', 'site-10b22', 'site-10b23', 'site-10r', 'site-11a', 'site-11b'];
 
 
   var me = document.currentScript;

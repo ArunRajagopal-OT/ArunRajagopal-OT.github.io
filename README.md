@@ -22,4 +22,12 @@ To add a new section page:
 2. In the copy, change the `<title>`, the meta description, the canonical URL and `data-section` (the `id` of the `<section>` in the parts).
 3. Add the URL to `sitemap.xml`.
 
-Short alias folders (`sector/`, `publication/`, `credential/`, `certifications/`, `client/`, `impact/`, `connect/`) only redirect to the main section page.
+Short alias folders (`sector/`, `publication/`, `credential/`, `certifications/`, `client/`, `impact/`, `connect/`, `recommendations/`) only redirect to the main section page.
+
+## References
+
+The References & Recommendations section lives in `exact/site-10r.part` (page `/references/`). To add a reference:
+
+1. Put the letter PDF in `assets/references/`.
+2. In `exact/site-10r.part`, copy one `<article class="card reference-card">` block inside `.reference-list` and change the company, dates, referee, quotes and PDF link. Keep quotes word for word from the letter.
+3. Do not repeat a referee's email address or phone number in the page text.

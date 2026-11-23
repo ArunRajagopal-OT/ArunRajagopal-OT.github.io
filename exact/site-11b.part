@@ -1,4 +1,4 @@
-entials', 'education', 'clients', 'contact'];
+entials', 'education', 'clients', 'references', 'contact'];
   const dockShell = q('#dockShell');
 
   function updateNavigation() {
@@ -15,6 +15,32 @@ entials', 'education', 'clients', 'contact'];
     qa('.nav-link').forEach(function (link) {
       link.classList.toggle('active', link.dataset.target === active);
     });
+
+    // On narrower desktops the dock scrolls sideways: keep the active link in view.
+    if (active !== lastActive) {
+      lastActive = active;
+      const dock = q('.dock');
+      const link = dock && q('.nav-link.active', dock);
+      if (link && dock.scrollWidth > dock.clientWidth + 1) {
+        dock.scrollTo({ left: link.offsetLeft - (dock.clientWidth - link.offsetWidth) / 2, behavior: 'smooth' });
+      }
+    }
+  }
+  let lastActive = null;
+
+  // Soft edge fades on the dock, only while it can scroll in that direction.
+  const dockEl = q('.dock');
+  function updateDockFade() {
+    if (!dockEl) return;
+    const max = dockEl.scrollWidth - dockEl.clientWidth;
+    dockEl.classList.toggle('fade-l', max > 1 && dockEl.scrollLeft > 2);
+    dockEl.classList.toggle('fade-r', max > 1 && dockEl.scrollLeft < max - 2);
+  }
+  if (dockEl) {
+    dockEl.addEventListener('scroll', updateDockFade, { passive: true });
+    window.addEventListener('resize', updateDockFade);
+    window.addEventListener('load', updateDockFade);
+    updateDockFade();
   }
 
   window.addEventListener('scroll', updateNavigation, { passive: true });
