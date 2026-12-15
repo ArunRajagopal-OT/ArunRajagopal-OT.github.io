@@ -31,3 +31,7 @@ The References & Recommendations section lives in `exact/site-10r.part` (page `/
 1. Put the letter PDF in `assets/references/`.
 2. In `exact/site-10r.part`, copy one `<article class="card reference-card">` block inside `.reference-list` and change the company, dates, referee, quotes and PDF link. Keep quotes word for word from the letter.
 3. Do not repeat a referee's email address or phone number in the page text.
+
+## Case Studies
+
+The Case Studies section and the Tools & Platforms strip live in `exact/site-09cs.part` (page `/case-studies/`). To add a case study, copy one `<article class="card sector-feature case-study">` block inside `.case-study-grid`. Keep client, employer, site and project names out of this section.

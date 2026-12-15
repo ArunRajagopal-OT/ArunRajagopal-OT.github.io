@@ -54,7 +54,7 @@
 @media(max-width:760px){.speaking-video-grid{grid-template-columns:1fr}}
 @media(max-width:560px){.speaking-event{padding:18px;gap:20px}.speaking-event-copy h3{font-size:21px}.pub-copy{padding:24px 22px}.pub-copy h3{font-size:21px}.speaking-full{padding:14px}}
 </style><section class="reveal" id="speaking">
-<div class="section-kicker">05. Speaking</div>
+<div class="section-kicker">06. Speaking</div>
 <h2 class="section-title">Speaking Opportunities</h2>
 <p class="section-copy">Panels, webinars and presentations where Arun shares practical perspectives on industrial cyber security, governance and standards.</p>
 
@@ -182,7 +182,7 @@
 </div>
 <script>(function(){var p=document.querySelector('#speaking .speaking-flyer-play');if(!p)return;function play(){var v=document.getElementById(p.getAttribute('data-play-target'));var h=document.getElementById('speaking-highlights')||v;if(!v)return;var rm=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;h.scrollIntoView({behavior:rm?'auto':'smooth',block:'start'});v.preload='auto';var r=v.play();if(r&&r.catch){r.catch(function(){v.muted=true;var r2=v.play();if(r2&&r2.catch)r2.catch(function(){});});}}p.addEventListener('click',play);p.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '||e.key==='Spacebar'){e.preventDefault();play();}});})();</script>
 </section><section class="reveal" id="publications">
-<div class="section-kicker">06. Publications</div>
+<div class="section-kicker">07. Publications</div>
 <h2 class="section-title">Publications</h2>
 <p class="section-copy">Articles and commentary by Arun on industrial cyber security, regulation and product security.</p>
 <article class="card pub-feature">

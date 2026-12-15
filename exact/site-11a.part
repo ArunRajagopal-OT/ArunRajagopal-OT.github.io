@@ -1,6 +1,6 @@
 <section class="reveal" id="contact">
 <div class="closing-panel card">
-<div class="section-kicker">11. Connect</div>
+<div class="section-kicker">12. Connect</div>
 <h2>Cybersecurity Leadership for Critical and Regulated Systems</h2>
 <p>Arun works at the intersection of engineering, cybersecurity, risk, regulation and business leadership, helping organisations set direction, strengthen resilience and deliver practical security improvement across critical environments.</p>
 <a class="btn-primary closing-link" href="https://www.linkedin.com/in/arajagopal/" rel="noopener" target="_blank">Connect on LinkedIn</a>
@@ -49,4 +49,4 @@
     });
   });
 
-  const sectionIds = ['hero', 'profile', 'leadership', 'sectors', 'impact', 'speaking', 'publications', 'cred
+  const sectionIds = ['hero', 'profile', 'leadership', 'sectors', 'case-studies', 'impact', 'speaking', 'publications', 'cred
